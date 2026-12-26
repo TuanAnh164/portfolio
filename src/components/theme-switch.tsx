@@ -20,12 +20,12 @@ function subscribe(callback: () => void) {
 }
 
 function getSnapshot() {
-  if (typeof document === "undefined") return "dark";
-  return document.documentElement.classList.contains("light") ? "light" : "dark";
+  if (typeof document === "undefined") return "light";
+  return document.documentElement.classList.contains("dark") ? "dark" : "light";
 }
 
 function getServerSnapshot() {
-  return "dark" as const;
+  return "light" as const;
 }
 
 /**
